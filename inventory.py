@@ -18,7 +18,6 @@ class InventoryManager:
 
 class InventoryManager:
     def __init__(self):
-        # Początkowy stan magazynu
         self._stock = {
             "Laptop": 5,
             "Smartfon": 3,
